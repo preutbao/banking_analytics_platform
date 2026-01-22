@@ -1,0 +1,30 @@
+# File: requirements.txt
+
+# Thư viện cơ bản
+pandas
+numpy
+seaborn
+matplotlib
+json
+
+# Thư viện tải dữ liệu
+vnstock==0.2.0
+pandas-datareader
+requests
+
+# Thư viện mô hình Kinh tế lượng
+linearmodels
+statsmodels
+scipy
+
+# Thư viện mô hình Machine Learning
+scikit-learn
+xgboost
+
+# Thư viện cho ứng dụng web (Thêm cho Streamlit)
+streamlit
+plotly
+
+# Thư viện cho API (Thêm cho OpenAI)
+openai
+python-dotenv
